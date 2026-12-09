@@ -118,8 +118,8 @@ MODULE_DOCS = {
 # Escape hatches, normally empty. The script already writes `module.name` for names that are rebound with `global`, patched by the
 # tests or defined inside an if/try. Add here what it cannot see: a name you rebind or patch some other way, or a pair of modules
 # whose import order the simulation complains about (the message tells you which pair).
-FORCE_QUALIFIED = set()   # names, e.g. {"STATE"}
-QUALIFY_PAIRS = set()     # (importing module, owner module), e.g. {("price", "llm_openai")}
+FORCE_QUALIFIED = {'C_STRONG', 'C_MENU_SEL', 'RES', 'C_HEAD2', 'Y_BOX_LINE', 'C_DIFF_DEL', 'C_TABLE_HEAD', 'C_HEAD3', 'ACC', 'C_QUOTE', 'PROMPT', 'C_EM', 'Y_BTN_R', 'C_NUMBER', 'C_RESULT_ERR', 'C_MENU_OFF', 'WARN', 'C_TOOL_NAME', 'C_RULE', 'C_STATUS', 'C_BTN', 'C_FENCE', 'C_BOX_TITLE', 'Y_CODE_TOP', 'Y_CHECK_OFF', 'ERR', 'Y_CODE_BAR', 'DOT', 'C_INPUT', 'C_MENU_ACT', 'C_BTN_SEL', 'HR', 'TICK', 'BAR', 'C_LINK', 'C_TABLE_LINE', 'Y_CHECK_ON', 'BUL', 'C_BOX', 'Y_BTN_L', 'Y_BOX_BL', 'C_DIFF_ADD', 'C_THINK', 'Y_BOX_TL', 'C_DIFF_MORE', 'C_MENU_TITLE', 'Y_BOX_SIDE', 'C_BULLET', 'WARN_SYM', 'Y_DIFF_ADD', 'C_MENU_HINT', 'C_RESULT', 'DIM', 'C_USER', 'C_TOOL', 'Y_DIFF_DEL', 'C_HEAD1', 'CROSS', 'C_CODEBLOCK', 'OK', 'C_LIVE', 'Y_POINTER', 'C_BOX_TEXT', 'QUO', 'CODE', 'SPIN'}   # names, e.g. {"STATE"}
+QUALIFY_PAIRS = {("cd_choose_the_folder_the", "deep_extensions_loop_hoo"), ("main_loop", "deep_extensions_loop_hoo"), ("menus", "deep_extensions_loop_hoo"), ("subagent", "deep_extensions_loop_hoo")}     # (importing module, owner module), e.g. {("price", "llm_openai")}
 
 # Names that stood for the file itself in the old single file.
 SPECIAL_NAMES = {"__file__": "SELF_FILE"}
